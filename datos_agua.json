@@ -1,0 +1,94 @@
+{
+  "guatemala": {
+    "pais": "Guatemala",
+    "lugares": [
+      {
+        "nombre": "Río Motagua",
+        "problema": "Desechos sólidos (plásticos), aguas residuales sin tratar y escorrentía agrícola.",
+        "imagen": "https://i0.wp.com/radiotgw.gob.gt/wp-content/uploads/2018/07/rio-motagua1.jpg?ssl=1",
+        "maps": "https://maps.app.goo.gl/QkSYcLJAFb1ksbBo9"
+      },
+      {
+        "nombre": "Lago de Amatitlán",
+        "problema": "Eutrofización severa por descargas industriales y aguas negras de la capital.",
+        "imagen": "https://www.prensalibre.com/wp-content/uploads/2021/03/amatiltan.jpg",
+        "maps": "https://maps.app.goo.gl/fWyUmxwMYTVgum3n9"
+      },
+      {
+        "nombre": "Río Villalobos",
+        "problema": "Principal afluente contaminante del Lago de Amatitlán; arrastra basura y químicos.",
+        "imagen": "https://www.prensalibre.com/wp-content/uploads/2017/08/1f9a8e2a-e6fb-49fd-a121-1136548c106d.jpg",
+        "maps": "https://maps.app.goo.gl/SoiK8F5VTDMSPKcE6"
+      },
+      {
+        "nombre": "Lago de Atitlán",
+        "problema": "Proliferación de cianobacterias por aguas residuales y fertilizantes.",
+        "imagen": "https://www.agenciaocote.com/wp-content/uploads/2025/10/contaminacion-del-lago-Atitlan.webp",
+        "maps": "https://maps.app.goo.gl/VBTHEe3TuL4vbPCv5"
+      },
+      {
+        "nombre": "Río Las Vacas",
+        "problema": "Alta concentración de aguas negras y basura doméstica que desembocan en el Motagua.",
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWpBdxDRlkcNJzU-XHX-oY6Bvap9o34MJaCEUVPNh9Pw&s=10",
+        "maps": "https://maps.app.goo.gl/jLHBgpVwJr4hH71T9"
+      },
+      {
+        "nombre": "Río Samalá",
+        "problema": "Contaminación por desechos textiles, tintes industriales y aguas residuales en Quetzaltenango y Retalhuleu.",
+        "imagen": "https://www.soy502.com/sites/default/files/styles/full_node/public/14711399_1258991214132507_7794133993663096172_o.jpg",
+        "maps": "https://maps.app.goo.gl/rvSFJHXtMS1vsbo88"
+      }
+    ]
+  },
+  "el salvador": {
+    "pais": "El Salvador",
+    "lugares": [
+      {
+        "nombre": "Río Acelhuate",
+        "problema": "Vertidos directos de aguas residuales urbanas e industriales del área metropolitana.",
+        "imagen": "https://wikimedia.org",
+        "maps": "https://google.com"
+      },
+      {
+        "nombre": "Río Lempa",
+        "problema": "Contaminación por agroquímicos, metales pesados y desechos sólidos.",
+        "imagen": "https://wikimedia.org",
+        "maps": "https://google.com"
+      }
+    ]
+  },
+  "honduras": {
+    "pais": "Honduras",
+    "lugares": [
+      {
+        "nombre": "Río Choluteca",
+        "problema": "Aguas negras sin tratar y residuos urbanos que atraviesan Tegucigalpa.",
+        "imagen": "https://wikimedia.org",
+        "maps": "https://google.com"
+      },
+      {
+        "nombre": "Lago de Yojoa",
+        "problema": "Eutrofización por piscicultura intensiva, minería y escorrentía agrícola.",
+        "imagen": "https://wikimedia.org",
+        "maps": "https://google.com"
+      }
+    ]
+  },
+  "mexico": {
+    "pais": "México",
+    "lugares": [
+      {
+        "nombre": "Río Santiago (Jalisco)",
+        "problema": "Descargas tóxicas industriales y metales pesados.",
+        "imagen": "https://wikimedia.org",
+        "maps": "https://google.com"
+      },
+      {
+        "nombre": "Río Atoyac (Puebla/Tlaxcala)",
+        "problema": "Residuos químicos de la industria textil y aguas municipales.",
+        "imagen": "",
+        "maps": "https://google.com"
+      }
+    ]
+  }
+}
